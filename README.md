@@ -4,13 +4,17 @@ This is a compiled list of public talks by Zalando Tech: meetup presentations, r
 We try to keep the list up-to-date --- please open a Pull Request to add a public presentation.
 
 ## 2026
+* [2026-11-19 KCD Porto x DevOps Days Portugal: Fail Fast Routing: Reusing the Ingress Controller as a Kubernetes Admission Webhook (Veronika Volokitina)](files/2026-11-19-kcd-porto-fail-fast-routing.pdf)
 * [2026-11-11 NDSML Summit 2026 Stockholm: The AI-Powered Exodus: Migrating 100 Teams by Decoupling Tech from Truth (Mukrram Ur Rahman & Eugene Klyuchnikov)](files/2026-11-11_the-ai-powered-exodus_NDSML-2026.pdf)
 * [2026-11-03 GoLab Bologna: sqlc deep dive: how SQL becomes type-safe Go code (Nikolay Kuznetsov)](files/2026-11-03_GoLab_Bologna_sqlc_deep_dive.pdf)
 * [2026-11-03 aiDevCon NYC 2026: Scaling Agentic Engineering at Zalando (Bartosz Ocytko)](files/2026-11-03-AI-DevCon-NYC-Scaling-Agentic-Engineering-at-Zalando.pdf) ([video](https://www.youtube.com/watch?v=niMX5QHChlA))
 * [2026-10-13 ai-PULSE 2026: Scaling Agentic Engineering in an Enterprise Environment (Bartosz Ocytko)](files/2026-10-13-ai-pulse-scaling-agentic-engineering.pdf) ([video](https://youtu.be/QtvKh_d_HkY))
 * [2026-10-05 Real-Time Berlin: Where Data gets Moving (Chaitanya Waikar)](files/2026-10-05_Abstracting_Kafka_At_Scale.pdf)
+* [2026-09-30 Cloud Native Days Austria: Fail Fast Routing: Reusing the Ingress Controller as a Kubernetes Admission Webhook (Veronika Volokitina)](files/2026-09-30-cloud-native-days-austria-fail-fast-routing.pdf) ([video](https://www.youtube.com/watch?v=sWPBADaPvmQ))
 * [2026-09-18 AGNTCon + MCPCon Europe 2026: Economies of Scale for MCP and Agents – Why You Need an Identity Broker (Magnus Jungsbluth, Jan Brennenstuhl)](files/2026-09-18_agentic-identity-broker.pdf)
 * [2026-09-17 DIWODO 2026: Automating Article Onboarding With Generative AI (Fellipe Alexandre)](files/2026-09-17_DIWODO_Automating_Article_Onboarding_With_GenAI.pdf)
+* [2026-09-17 Swiss Cloud Native Day: Fail Fast Routing: Reusing the Ingress Controller as a Kubernetes Admission Webhook (Veronika Volokitina)](files/2026-09-17-swiss-cloud-native-day-fail-fast-routing.pdf) ([video](https://www.youtube.com/watch?v=EwJ5jCMVZdQ))
+* [2026-08-13 GopherCon UK: One Definition of Valid: Reusing runtime route construction at apply time in Go (Veronika Volokitina)](files/2026-08-13-gophercon-uk-one-definition-of-valid.pdf) ([video](https://www.youtube.com/watch?v=UdsiZr9HEJI))
 * [2026-06-26 Swiss PGDay (lightning talk): SQL-first application development with sqlc (Nikolay Kuznetsov)](files/2026-06-26_Swiss_PGDay_sqlc.pdf)
 * [2026-06-17 Databricks Data + AI Summit 2026 San Francisco: Stop Arguing About Numbers: How Zalando Scales Governance with Unity Catalog and Metric Views (Mukrram Ur Rahman & Fabian Halkivaha)](files/2026-06-17_stop-arguing-about-numbers_DAIS-2026.pdf)
 * [2026-05-20 KCD Helsinki: Type-safe Postgres access in cloud-native applications with sqlc (Nikolay Kuznetsov)](files/2026-05-20_KCD_Helsinki_sqlc.pdf)
@@ -22,6 +26,7 @@ We try to keep the list up-to-date --- please open a Pull Request to add a publi
 ## 2025
 * [2025-11-05 Zalando x Callstack Webinar: Scaling React Native at Zalando: How Brownfield Migration Paid Off (Ghasem Bakhtiari, René Eichhorn)](https://www.callstack.com/events/scaling-react-native-at-zalando-lessons-from-brownfield-migration)
 * [2025-11-04 Helsinki Postgres meetup: SQL compiler (sqlc): code generation matters (Nikolay Kuznetsov)](files/2025-11-04_Helsinki_Postgres_sqlc.pdf)
+* [2025-10-28 Women Techmakers Berlin: Route validation in Skipper: Catching incidents before they happen (Veronika Volokitina)](files/2025-10-28-women-techmakers-berlin-route-validation-in-skipper.pdf)
 * [2025-10-21 PG Conf EU 2025: Meet-ups as Stepping Stones: Building a PG Community in Berlin (Sergey Dudoladov)](files/2025-10-21-meet-ups-as-stepping-stones.pdf)
 * [2025-10-07 GoLab Florence: Beyond sqlc: teaching AI to generate repositories and integration tests in Go (Nikolay Kuznetsov)](files/2025-10-07_GoLab_Florence_Beyond_sqlc.pdf) ([video](https://www.youtube.com/watch?v=4-xOeWM8p9M))
 * [2025-09-10 ContainerDays Hamburg: Revisiting the Outbox Pattern in Go (Nikolay Kuznetsov)](files/2025-09-10_cds_hamburg_revisiting_outbox_pattern_go.pdf) ([video](https://www.youtube.com/watch?v=bITgYQZBnpo))
